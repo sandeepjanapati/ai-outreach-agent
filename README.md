@@ -72,7 +72,6 @@ Every Gemini prompt enforces strict constraints to prevent generic, low-quality 
 - **Structural format enforcement** — "Output format: SUBJECT: [subject] BODY: [body]"
 - **Length constraints** — Cold email <150 words, LinkedIn request <300 chars
 - **CTA variation** — "CTA must be UNIQUE — do NOT always say '15 minutes this Thursday'"
-- **Identity enforcement** — "Do NOT write [Your Name] — use the actual name provided"
 
 ### Robust LLM Output Parsing with Fallbacks
 The `_parse_improved()` method handles Gemini's inconsistent formatting. It parses structured output by detecting field prefixes (`COLD_EMAIL_SUBJECT:`, `COLD_EMAIL_BODY:`, etc.), accumulates multi-line content, and falls back to extracting from earlier-step drafts if the final improvement step doesn't follow the expected format. This makes the pipeline resilient to LLM output variance.
