@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Excel & Word lock files
+~$*.xlsx
+~$*.docx
+
+# Generated outputs
+output/*.json
+
+# Campaign tracking
+data/tracking.csv
